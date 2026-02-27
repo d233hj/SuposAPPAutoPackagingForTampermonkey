@@ -1,0 +1,2 @@
+# SuposAPPAutoPackagingForTampermonkey
+一个为supos上的软件包进行自动打包的tampermonkey脚本，依赖于edge或者chrome，借助deepseek所写
